@@ -1,0 +1,2 @@
+- **Code (HTML/CSS/JS & interactive canvas):** Apache-2.0
+- **Personal biography, essays, and portrait:** All rights reserved © Chung-Hung (Walter) Tsai
